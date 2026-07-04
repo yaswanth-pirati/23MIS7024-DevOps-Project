@@ -1,0 +1,221 @@
+/* =============================================================
+   TechNova 2026 — Responsive Stylesheet
+   Breakpoints: 1200px / 992px / 768px / 576px / 400px
+   ============================================================= */
+
+/* -------------------------------------------------------------
+   LARGE DESKTOP / LAPTOP (<=1200px)
+   ------------------------------------------------------------- */
+@media (max-width: 1200px) {
+  :root { --max-width: 100%; }
+  .events-grid { grid-template-columns: repeat(3, 1fr); }
+  .feature-grid { grid-template-columns: repeat(2, 1fr); }
+  .speakers-grid { grid-template-columns: repeat(3, 1fr); }
+  .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+  .committee-grid { grid-template-columns: repeat(3, 1fr); }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-lg); }
+}
+
+/* -------------------------------------------------------------
+   TABLET (<=992px)
+   ------------------------------------------------------------- */
+@media (max-width: 992px) {
+  .container { padding-inline: var(--space-sm); }
+
+  .nav-links { display: none; }
+  .nav-toggle { display: flex; }
+
+  .nav-links.mobile-open {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: var(--nav-height);
+    right: 0;
+    width: min(320px, 80vw);
+    height: calc(100vh - var(--nav-height));
+    background: rgba(8, 12, 28, 0.98);
+    backdrop-filter: blur(20px);
+    padding: var(--space-lg) var(--space-md);
+    gap: var(--space-md);
+    border-left: 1px solid var(--border-glass);
+    z-index: 1050;
+    overflow-y: auto;
+  }
+
+  .events-grid, .news-grid { grid-template-columns: repeat(2, 1fr); }
+  .feature-grid, .speakers-grid, .gallery-grid, .committee-grid, .mv-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .about-split, .contact-grid { grid-template-columns: 1fr; }
+  .about-split .about-image { order: -1; }
+
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: var(--space-lg); }
+
+  .timeline::before { left: 90px; }
+  .timeline-dot { left: 84px; }
+  .timeline-item { grid-template-columns: 80px 1fr; }
+
+  .slider-arrow.prev { left: 0; }
+  .slider-arrow.next { right: 0; }
+
+  .form-grid { grid-template-columns: 1fr; }
+}
+
+/* -------------------------------------------------------------
+   MOBILE LANDSCAPE / SMALL TABLET (<=768px)
+   ------------------------------------------------------------- */
+@media (max-width: 768px) {
+  html { font-size: 58%; }
+
+  .section { padding-block: var(--space-xl); }
+
+  .hero { min-height: 92vh; }
+  .hero-cta { flex-direction: column; align-items: stretch; }
+  .hero-cta .btn { width: 100%; }
+
+  .countdown { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); padding: var(--space-sm); }
+  .countdown::before { grid-column: 1 / -1; text-align: center; }
+  .countdown-sep { display: none; }
+  .countdown-unit { min-width: unset; }
+
+  .events-grid, .news-grid, .feature-grid, .gallery-grid, .committee-grid, .mv-grid { grid-template-columns: repeat(1, 1fr); }
+  .gallery-item.span-2 { grid-column: span 1; }
+
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .newsletter { flex-direction: column; text-align: center; }
+  .newsletter-form { width: 100%; justify-content: center; }
+  .newsletter-form input { min-width: unset; flex: 1; }
+
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+
+  .timeline::before { left: 60px; }
+  .timeline-dot { left: 54px; }
+  .timeline-item { grid-template-columns: 50px 1fr; gap: var(--space-sm); }
+  .timeline-time { font-size: 1.1rem; }
+
+  .speakers-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .slider-arrow { display: none; }
+
+  .form-card { padding: var(--space-md); }
+}
+
+/* -------------------------------------------------------------
+   MOBILE PORTRAIT (<=576px)
+   ------------------------------------------------------------- */
+@media (max-width: 576px) {
+  .nav-logo .logo-year { display: none; }
+
+  .hero-badge { font-size: 1.1rem; padding: 0.6rem 1.4rem; }
+  .hero-tagline { font-size: 1.6rem; }
+
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .stat-number { font-size: 3rem; }
+
+  .event-card-media { height: 160px; }
+
+  .speakers-grid { grid-template-columns: repeat(1, 1fr); }
+
+  .footer-grid { grid-template-columns: 1fr; text-align: center; }
+  .footer-brand p { margin-inline: auto; }
+  .footer-socials { justify-content: center; }
+  .footer-col a { text-align: center; }
+
+  .committee-grid { grid-template-columns: 1fr 1fr; }
+
+  .radio-group, .checkbox-group { flex-direction: column; gap: 1rem; }
+
+  .scroll-top-btn { bottom: 1.4rem; right: 1.4rem; width: 42px; height: 42px; }
+
+  .lightbox-nav { width: 38px; height: 38px; font-size: 1.5rem; }
+}
+
+/* -------------------------------------------------------------
+   SMALL MOBILE (<=400px)
+   ------------------------------------------------------------- */
+@media (max-width: 400px) {
+  html { font-size: 54%; }
+  .hero-content { padding-inline: var(--space-xs); }
+  .countdown { grid-template-columns: repeat(2, 1fr); }
+  .committee-grid { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+}
+
+/* -------------------------------------------------------------
+   PRINT
+   ------------------------------------------------------------- */
+@media print {
+  .navbar, .scroll-top-btn, .hero canvas, .page-loader, .lightbox { display: none !important; }
+  body { background: #fff; color: #000; }
+}
+
+/* -------------------------------------------------------------
+   SHORT / LANDSCAPE VIEWPORTS (phones rotated)
+   ------------------------------------------------------------- */
+@media (max-height: 480px) and (orientation: landscape) {
+  .hero { min-height: auto; padding-block: var(--space-xl) var(--space-lg); }
+  .scroll-indicator { display: none; }
+  .page-header { padding-top: calc(var(--nav-height) + var(--space-md)); padding-bottom: var(--space-md); }
+}
+
+/* -------------------------------------------------------------
+   EVENTS PAGE FINE TUNING
+   ------------------------------------------------------------- */
+@media (max-width: 992px) {
+  .events-page .filter-bar { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 0.6rem; }
+  .events-page .filter-btn { flex-shrink: 0; }
+}
+
+/* -------------------------------------------------------------
+   SCHEDULE PAGE FINE TUNING
+   ------------------------------------------------------------- */
+@media (max-width: 576px) {
+  .timeline-content { padding: var(--space-xs) var(--space-sm); }
+  .timeline-content h4 { font-size: 1.6rem; }
+  .day-tabs { flex-wrap: wrap; }
+}
+
+/* -------------------------------------------------------------
+   REGISTRATION FORM FINE TUNING
+   ------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .form-card h2 { font-size: 2.6rem; }
+  .terms-row { align-items: center; }
+}
+
+/* -------------------------------------------------------------
+   ABOUT / CONTACT FINE TUNING
+   ------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .mv-grid { grid-template-columns: 1fr; }
+  .map-embed { height: 240px; }
+  .contact-info-item { flex-direction: column; }
+  .contact-info-icon { margin-bottom: 0.4rem; }
+}
+
+/* -------------------------------------------------------------
+   ACCESSIBILITY — LARGER TAP TARGETS ON TOUCH
+   ------------------------------------------------------------- */
+@media (hover: none) and (pointer: coarse) {
+  .btn, .filter-btn, .nav-links a, .footer-socials a, .speaker-socials a {
+    min-height: 44px;
+  }
+  .gallery-item:hover img { transform: none; }
+  .event-card:hover { transform: none; }
+}
+
+/* -------------------------------------------------------------
+   HIGH RESOLUTION DISPLAYS
+   ------------------------------------------------------------- */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .glass-card, .navbar { backdrop-filter: blur(20px); }
+}
+
+/* -------------------------------------------------------------
+   VERY LARGE SCREENS
+   ------------------------------------------------------------- */
+@media (min-width: 1600px) {
+  :root { --max-width: 1400px; }
+  html { font-size: 64%; }
+}

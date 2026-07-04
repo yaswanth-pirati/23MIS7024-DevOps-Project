@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events | TechNova 2026</title>
+  <meta name="description" content="Explore all eight TechNova 2026 event tracks — coding, hackathon, AI workshop, robotics, gaming, paper presentation, project expo and quiz." />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body class="events-page">
+
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-mark"></div>
+    <p class="loader-text">LOADING EVENTS ...</p>
+  </div>
+
+  <header>
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="container">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>
+          TechNova <span class="logo-year">2026</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html" class="active">Events</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="register.html" class="btn btn-primary btn-sm">Register Now</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle dark or light theme">🌙</button>
+          <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">./events</span>
+        <h1>Eight Tracks, Zero Limits</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Events</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" data-filter-group="events">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="coding">Coding</button>
+          <button class="filter-btn" data-filter="hackathon">Hackathon</button>
+          <button class="filter-btn" data-filter="ai-workshop">AI Workshop</button>
+          <button class="filter-btn" data-filter="robotics">Robotics</button>
+          <button class="filter-btn" data-filter="gaming">Gaming</button>
+          <button class="filter-btn" data-filter="paper">Paper Presentation</button>
+          <button class="filter-btn" data-filter="expo">Project Expo</button>
+          <button class="filter-btn" data-filter="quiz">Quiz</button>
+        </div>
+
+        <div class="grid events-grid">
+
+          <article class="glass-card event-card reveal" data-event-category="coding">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-code/600/400" alt="Students typing code during a competitive programming round" loading="lazy" />
+              <span class="event-card-category">Coding</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta"><span>📅 Nov 20</span><span>📍 Lab Complex A</span></div>
+              <h3>CodeStorm</h3>
+              <p>A 3-hour competitive programming sprint across three algorithmic rounds — DSA, optimization and a surprise round.</p>
+              <div class="event-card-footer"><a href="register.html" class="btn btn-outline btn-sm btn-block">Register</a></div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" data-event-category="hackathon">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-hack/600/400" alt="Team huddled around laptops during a hackathon" loading="lazy" />
+              <span class="event-card-category">Hackathon</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta"><span>📅 Nov 20-21</span><span>📍 Innovation Hall</span></div>
+              <h3>Hack the Future</h3>
+              <p>24-hour build sprint across six real-world problem tracks, mentored by industry engineers.</p>
+              <div class="event-card-footer"><a href="register.html" class="btn btn-outline btn-sm btn-block">Register</a></div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" data-event-category="ai-workshop">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-ai/600/400" alt="Workshop attendees looking at a neural network diagram on screen" loading="lazy" />
+              <span class="event-card-category">AI Workshop</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta"><span>📅 Nov 19</span><span>📍 Seminar Hall 2</span></div>
+              <h3>Neural Nexus</h3>
+              <p>Hands-on workshop building and fine-tuning a small language model from scratch.</p>
+              <div class="event-card-footer"><a href="register.html" class="btn btn-outline btn-sm btn-block">Register</a></div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" data-event-category="robotics">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-robo/600/400" alt="Small autonomous robot navigating an obstacle course" loading="lazy" />
+              <span class="event-card-category">Robotics</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta"><span>📅 Nov 21</span><span>📍 Robotics Arena</span></div>
+              <h3>Bot Wars</h3>
+              <p>Design and battle autonomous bots through obstacle courses for the champion's trophy.</p>
+              <div class="event-card-footer"><a href="register.html" class="btn btn-outline btn-sm btn-block">Register</a></div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" data-event-category="gaming">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-game/600/400" alt="Gaming setup with controllers and monitors at a LAN tournament" loading="lazy" />
+              <span class="event-card-category">Gaming</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta"><span>📅 Nov 20</span><span>📍 Games Lounge</span></div>
+              <h3>LAN Legends</h3>
+              <p>Campus-wide gaming tournament across FIFA, Valorant and a retro-arcade side bracket.</p>
+              <div class="event-card-footer"><a href="register.html" class="btn btn-outline btn-sm btn-block">Register</a></div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" data-event-category="paper">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-paper/600/400" alt="Student presenting a research paper to a panel of judges" loading="lazy" />
+              <span class="event-card-category">Paper Presentation</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta"><span>📅 Nov 19</span><span>📍 Conference Room</span></div>
+              <h3>Research Rally</h3>
+              <p>Present original research across AI, systems, and emerging tech to an academic-industry panel.</p>
+              <div class="event-card-footer"><a href="register.html" class="btn btn-outline btn-sm btn-block">Register</a></div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" data-event-category="expo">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-expo/600/400" alt="Students demonstrating a hardware prototype at an expo booth" loading="lazy" />
+              <span class="event-card-category">Project Expo</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta"><span>📅 Nov 21</span><span>📍 Exhibition Ground</span></div>
+              <h3>Innovate Expo</h3>
+              <p>Showcase working prototypes to investors, alumni and faculty judges for seed-grant funding.</p>
+              <div class="event-card-footer"><a href="register.html" class="btn btn-outline btn-sm btn-block">Register</a></div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal" data-event-category="quiz">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-quiz/600/400" alt="Quiz buzzer and scoreboard on stage" loading="lazy" />
+              <span class="event-card-category">Quiz</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta"><span>📅 Nov 19</span><span>📍 Auditorium</span></div>
+              <h3>Byte Battle Quiz</h3>
+              <p>A fast-paced tech and general-knowledge quiz with buzzer rounds and a rapid-fire finale.</p>
+              <div class="event-card-footer"><a href="register.html" class="btn btn-outline btn-sm btn-block">Register</a></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span class="logo-mark">&lt;/&gt;</span> TechNova 2026</a>
+          <p>A national level technical fest organized by the Department of Computer Science.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter / X">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="events.html">Events</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="speakers.html">Speakers</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+        <div class="footer-col">
+          <h5>Fest</h5>
+          <a href="about.html">About Us</a>
+          <a href="register.html">Registration</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <a href="tel:+911234567890">+91 12345 67890</a>
+          <a href="mailto:technova2026@university.edu">technova2026@university.edu</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 TechNova · Department of Computer Science. All rights reserved.</span>
+        <span>Designed &amp; built by the TechNova Web Team</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

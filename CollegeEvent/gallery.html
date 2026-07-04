@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | TechNova 2026</title>
+  <meta name="description" content="Photo gallery from past editions of TechNova — technical, cultural, workshop and hackathon moments." />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-mark"></div>
+    <p class="loader-text">LOADING GALLERY ...</p>
+  </div>
+
+  <header>
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="container">
+        <a href="index.html" class="nav-logo"><span class="logo-mark" aria-hidden="true">&lt;/&gt;</span> TechNova <span class="logo-year">2026</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="register.html" class="btn btn-primary btn-sm">Register Now</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle dark or light theme">🌙</button>
+          <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">./gallery</span>
+        <h1>Moments From TechNova</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" data-filter-group="gallery">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="technical">Technical</button>
+          <button class="filter-btn" data-filter="cultural">Cultural</button>
+          <button class="filter-btn" data-filter="workshops">Workshops</button>
+          <button class="filter-btn" data-filter="hackathon">Hackathon</button>
+        </div>
+
+        <div class="grid gallery-grid">
+          <div class="gallery-item span-2 reveal" data-category="hackathon">
+            <img src="https://picsum.photos/seed/gal-1/800/500" alt="Team celebrating after winning the hackathon" loading="lazy" />
+            <div class="overlay"><span>Hack the Future — Winning Team, 2025</span></div>
+          </div>
+          <div class="gallery-item reveal" data-category="technical">
+            <img src="https://picsum.photos/seed/gal-2/500/500" alt="Student debugging code on a laptop" loading="lazy" />
+            <div class="overlay"><span>CodeStorm Finals</span></div>
+          </div>
+          <div class="gallery-item reveal" data-category="workshops">
+            <img src="https://picsum.photos/seed/gal-3/500/500" alt="Workshop instructor explaining a robotics circuit" loading="lazy" />
+            <div class="overlay"><span>Robotics Workshop</span></div>
+          </div>
+          <div class="gallery-item reveal" data-category="cultural">
+            <img src="https://picsum.photos/seed/gal-4/500/500" alt="Students performing at the cultural night" loading="lazy" />
+            <div class="overlay"><span>Cultural Night</span></div>
+          </div>
+          <div class="gallery-item reveal" data-category="technical">
+            <img src="https://picsum.photos/seed/gal-5/500/500" alt="Robot navigating an obstacle course" loading="lazy" />
+            <div class="overlay"><span>Bot Wars Arena</span></div>
+          </div>
+          <div class="gallery-item span-2 reveal" data-category="workshops">
+            <img src="https://picsum.photos/seed/gal-6/800/500" alt="Large group attending the AI workshop" loading="lazy" />
+            <div class="overlay"><span>Neural Nexus Workshop</span></div>
+          </div>
+          <div class="gallery-item reveal" data-category="hackathon">
+            <img src="https://picsum.photos/seed/gal-7/500/500" alt="Mentor guiding a hackathon team" loading="lazy" />
+            <div class="overlay"><span>Mentor Rounds</span></div>
+          </div>
+          <div class="gallery-item reveal" data-category="cultural">
+            <img src="https://picsum.photos/seed/gal-8/500/500" alt="Crowd cheering during the closing ceremony" loading="lazy" />
+            <div class="overlay"><span>Closing Ceremony</span></div>
+          </div>
+          <div class="gallery-item reveal" data-category="technical">
+            <img src="https://picsum.photos/seed/gal-9/500/500" alt="Judges evaluating a project expo booth" loading="lazy" />
+            <div class="overlay"><span>Innovate Expo</span></div>
+          </div>
+          <div class="gallery-item reveal" data-category="workshops">
+            <img src="https://picsum.photos/seed/gal-10/500/500" alt="Students collaborating during a design-thinking session" loading="lazy" />
+            <div class="overlay"><span>Design Thinking Session</span></div>
+          </div>
+          <div class="gallery-item span-2 reveal" data-category="cultural">
+            <img src="https://picsum.photos/seed/gal-11/800/500" alt="Students gathered for the fest opening ceremony" loading="lazy" />
+            <div class="overlay"><span>Opening Ceremony Crowd</span></div>
+          </div>
+          <div class="gallery-item reveal" data-category="hackathon">
+            <img src="https://picsum.photos/seed/gal-12/500/500" alt="Team pitching their hackathon project on stage" loading="lazy" />
+            <div class="overlay"><span>Final Pitch Round</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" role="dialog" aria-label="Image preview">
+    <button class="lightbox-close" aria-label="Close preview">✕</button>
+    <button class="lightbox-nav prev" aria-label="Previous image">‹</button>
+    <img src="" alt="" />
+    <button class="lightbox-nav next" aria-label="Next image">›</button>
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span class="logo-mark">&lt;/&gt;</span> TechNova 2026</a>
+          <p>A national level technical fest organized by the Department of Computer Science.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter / X">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="events.html">Events</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="speakers.html">Speakers</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+        <div class="footer-col">
+          <h5>Fest</h5>
+          <a href="about.html">About Us</a>
+          <a href="register.html">Registration</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <a href="tel:+911234567890">+91 12345 67890</a>
+          <a href="mailto:technova2026@university.edu">technova2026@university.edu</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 TechNova · Department of Computer Science. All rights reserved.</span>
+        <span>Designed &amp; built by the TechNova Web Team</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechNova 2026 | National Level Technical Fest — Dept. of Computer Science</title>
+  <meta name="description" content="TechNova 2026 is a 3-day national level technical fest hosted by the Department of Computer Science, featuring hackathons, AI workshops, robotics, coding contests and more." />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-mark"></div>
+    <p class="loader-text">BOOTING TECHNOVA_2026 ...</p>
+  </div>
+
+  <!-- ============================= NAVBAR ============================= -->
+  <header>
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="container">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>
+          TechNova <span class="logo-year">2026</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="register.html" class="btn btn-primary btn-sm">Register Now</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle dark or light theme">🌙</button>
+          <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+      <div class="hero-bg-image" role="img" aria-label="Students collaborating at a technical fest"></div>
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="hero-badge"><span class="dot"></span> Registrations Open · Dept. of Computer Science</span>
+
+        <h1 class="hero-title">
+          <span class="line">TECH<span class="text-gradient">NOVA</span></span>
+          <span class="line">2026</span>
+        </h1>
+
+        <p class="hero-tagline">
+          A national level technical fest where <span class="hero-typed" data-words="ideas compile.|code ships.|robots roam.|hackers hack.|innovation ignites."></span>
+        </p>
+
+        <div class="hero-cta">
+          <a href="register.html" class="btn btn-primary">Register Now →</a>
+          <a href="#about-preview" class="btn btn-outline">Learn More</a>
+        </div>
+
+        <div class="countdown" data-target="2026-11-20T09:00:00">
+          <div class="countdown-unit"><span class="value" data-unit="days">00</span><span class="label">Days</span></div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit"><span class="value" data-unit="hours">00</span><span class="label">Hours</span></div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit"><span class="value" data-unit="minutes">00</span><span class="label">Minutes</span></div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit"><span class="value" data-unit="seconds">00</span><span class="label">Seconds</span></div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="wheel"></div>
+        SCROLL
+      </div>
+    </section>
+
+    <!-- ====================== UPCOMING EVENTS ====================== -->
+    <section class="section" id="events-preview">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">./upcoming-events</span>
+          <h2>Eight tracks. One fest.</h2>
+          <p>From competitive coding to robotics — pick your arena and compete with the country's brightest minds.</p>
+        </div>
+
+        <div class="grid events-grid">
+          <article class="glass-card event-card reveal">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-code/600/400" alt="Students typing code on laptops during a contest" loading="lazy" />
+              <span class="event-card-category">Coding</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta">
+                <span>📅 Nov 20</span>
+                <span>📍 Lab Complex A</span>
+              </div>
+              <h3>CodeStorm</h3>
+              <p>A 3-hour competitive programming sprint across three algorithmic rounds.</p>
+              <div class="event-card-footer"><a href="events.html" class="btn btn-outline btn-sm btn-block">View Details</a></div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal reveal-delay-1">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-hack/600/400" alt="Team of students brainstorming around a laptop at a hackathon" loading="lazy" />
+              <span class="event-card-category">Hackathon</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta">
+                <span>📅 Nov 20-21</span>
+                <span>📍 Innovation Hall</span>
+              </div>
+              <h3>Hack the Future</h3>
+              <p>A 24-hour build sprint solving real-world problems with mentors from industry.</p>
+              <div class="event-card-footer"><a href="events.html" class="btn btn-outline btn-sm btn-block">View Details</a></div>
+            </div>
+          </article>
+
+          <article class="glass-card event-card reveal reveal-delay-2">
+            <div class="event-card-media">
+              <img src="https://picsum.photos/seed/technova-robo/600/400" alt="A robotics arena with a small autonomous robot" loading="lazy" />
+              <span class="event-card-category">Robotics</span>
+            </div>
+            <div class="event-card-body">
+              <div class="event-card-meta">
+                <span>📅 Nov 21</span>
+                <span>📍 Robotics Arena</span>
+              </div>
+              <h3>Bot Wars</h3>
+              <p>Design and battle autonomous bots through obstacle courses for the champion's trophy.</p>
+              <div class="event-card-footer"><a href="events.html" class="btn btn-outline btn-sm btn-block">View Details</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="flex-center" style="margin-top: 3.2rem;">
+          <a href="events.html" class="btn btn-primary">See All 8 Events</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== WHY ATTEND ====================== -->
+    <section class="section" id="about-preview" style="background: var(--bg-elevated);">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">./why-attend</span>
+          <h2>Built for builders</h2>
+          <p>TechNova is where classroom concepts meet real deadlines, real judges and real prizes.</p>
+        </div>
+
+        <div class="grid feature-grid">
+          <div class="glass-card feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">🏆</div>
+            <h4>₹5L+ in Prizes</h4>
+            <p>Cash prizes, internship offers and goodies across all eight event tracks.</p>
+          </div>
+          <div class="glass-card feature-card reveal reveal-delay-1">
+            <div class="feature-icon" aria-hidden="true">🎤</div>
+            <h4>Industry Speakers</h4>
+            <p>Sessions and keynotes from engineers at leading product and research companies.</p>
+          </div>
+          <div class="glass-card feature-card reveal reveal-delay-2">
+            <div class="feature-icon" aria-hidden="true">🤝</div>
+            <h4>1500+ Delegates</h4>
+            <p>Meet students from 80+ colleges across the country and build your network.</p>
+          </div>
+          <div class="glass-card feature-card reveal reveal-delay-3">
+            <div class="feature-icon" aria-hidden="true">📜</div>
+            <h4>Certified Participation</h4>
+            <p>Every registered participant receives a verifiable digital certificate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== STATISTICS ====================== -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="stats-band reveal">
+          <div class="grid stats-grid">
+            <div>
+              <span class="stat-number" data-count="1500" data-suffix="+">0</span>
+              <p class="stat-label">Participants</p>
+            </div>
+            <div>
+              <span class="stat-number" data-count="80" data-suffix="+">0</span>
+              <p class="stat-label">Colleges</p>
+            </div>
+            <div>
+              <span class="stat-number" data-count="8" data-suffix="">0</span>
+              <p class="stat-label">Event Tracks</p>
+            </div>
+            <div>
+              <span class="stat-number" data-count="25" data-suffix="+">0</span>
+              <p class="stat-label">Guest Speakers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== SPONSORS ====================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">./sponsors</span>
+          <h2>Backed by industry</h2>
+        </div>
+        <div class="sponsor-marquee reveal">
+          <div class="sponsor-track">
+            <span class="sponsor-name">ByteForge</span>
+            <span class="sponsor-name">Nimbus Cloud</span>
+            <span class="sponsor-name">Vertex Robotics</span>
+            <span class="sponsor-name">Quanta Systems</span>
+            <span class="sponsor-name">Pixel Labs</span>
+            <span class="sponsor-name">Orbit Analytics</span>
+            <span class="sponsor-name">ByteForge</span>
+            <span class="sponsor-name">Nimbus Cloud</span>
+            <span class="sponsor-name">Vertex Robotics</span>
+            <span class="sponsor-name">Quanta Systems</span>
+            <span class="sponsor-name">Pixel Labs</span>
+            <span class="sponsor-name">Orbit Analytics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== TESTIMONIALS ====================== -->
+    <section class="section" style="background: var(--bg-elevated);">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">./testimonials</span>
+          <h2>From last year's delegates</h2>
+        </div>
+
+        <div class="testimonial-slider reveal">
+          <button class="slider-arrow prev" aria-label="Previous testimonial">‹</button>
+          <div class="testimonial-track">
+            <div class="testimonial-slide">
+              <img src="https://i.pravatar.cc/150?img=32" alt="Portrait of Ananya Rao" loading="lazy" />
+              <p class="testimonial-quote">"Hack the Future gave me my first real product to ship — and my first job lead."</p>
+              <p class="testimonial-author">Ananya Rao · NIT Warangal</p>
+            </div>
+            <div class="testimonial-slide">
+              <img src="https://i.pravatar.cc/150?img=12" alt="Portrait of Rohan Mehta" loading="lazy" />
+              <p class="testimonial-quote">"The AI workshop track was more hands-on than most semester courses."</p>
+              <p class="testimonial-author">Rohan Mehta · BITS Pilani</p>
+            </div>
+            <div class="testimonial-slide">
+              <img src="https://i.pravatar.cc/150?img=47" alt="Portrait of Sara Iyer" loading="lazy" />
+              <p class="testimonial-quote">"Bot Wars is chaotic, loud, and the best three hours of my college life."</p>
+              <p class="testimonial-author">Sara Iyer · VIT Vellore</p>
+            </div>
+          </div>
+          <button class="slider-arrow next" aria-label="Next testimonial">›</button>
+          <div class="slider-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== LATEST NEWS ====================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">./latest-news</span>
+          <h2>What's new</h2>
+        </div>
+
+        <div class="grid news-grid">
+          <article class="glass-card news-card reveal">
+            <p class="news-date">Oct 02, 2026</p>
+            <h4>Keynote speaker lineup announced</h4>
+            <p>Five engineering leaders confirmed for the opening day keynote sessions.</p>
+            <a href="speakers.html" class="news-link">Meet the speakers →</a>
+          </article>
+          <article class="glass-card news-card reveal reveal-delay-1">
+            <p class="news-date">Sep 18, 2026</p>
+            <h4>Early-bird registration extended</h4>
+            <p>Discounted passes now available through the end of October.</p>
+            <a href="register.html" class="news-link">Register now →</a>
+          </article>
+          <article class="glass-card news-card reveal reveal-delay-2">
+            <p class="news-date">Sep 05, 2026</p>
+            <h4>Hackathon problem statements released</h4>
+            <p>Six real-world tracks for Hack the Future are now live on the events page.</p>
+            <a href="events.html" class="news-link">Browse events →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== NEWSLETTER ====================== -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="newsletter reveal">
+          <div>
+            <h3>Never miss an update</h3>
+            <p>Deadlines, speaker drops and schedule changes — straight to your inbox.</p>
+          </div>
+          <form class="newsletter-form" novalidate>
+            <label for="newsletterEmail" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="you@college.edu" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span class="logo-mark">&lt;/&gt;</span> TechNova 2026</a>
+          <p>A national level technical fest organized by the Department of Computer Science, celebrating code, robotics and everything in between.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter / X">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="events.html">Events</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="speakers.html">Speakers</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+        <div class="footer-col">
+          <h5>Fest</h5>
+          <a href="about.html">About Us</a>
+          <a href="register.html">Registration</a>
+          <a href="contact.html">Contact</a>
+          <a href="#">Brochure (PDF)</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <a href="tel:+911234567890">+91 12345 67890</a>
+          <a href="mailto:technova2026@university.edu">technova2026@university.edu</a>
+          <a href="contact.html">Dept. of Computer Science, University Campus</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 TechNova · Department of Computer Science. All rights reserved.</span>
+        <span>Designed &amp; built by the TechNova Web Team</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

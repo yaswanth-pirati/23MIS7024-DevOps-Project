@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | TechNova 2026</title>
+  <meta name="description" content="Register for TechNova 2026 — pick your event, fill your details and secure your seat." />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-mark"></div>
+    <p class="loader-text">LOADING REGISTRATION ...</p>
+  </div>
+
+  <header>
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="container">
+        <a href="index.html" class="nav-logo"><span class="logo-mark" aria-hidden="true">&lt;/&gt;</span> TechNova <span class="logo-year">2026</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="register.html" class="btn btn-primary btn-sm active">Register Now</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle dark or light theme">🌙</button>
+          <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">./register</span>
+        <h1>Secure Your Seat</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Register</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form id="registrationForm" class="glass-card form-card" novalidate>
+          <div class="section-heading">
+            <h2>Registration Form</h2>
+            <p>Fields marked <span class="required">*</span> are required.</p>
+          </div>
+
+          <div class="grid form-grid">
+
+            <div class="form-group">
+              <label for="regName">Full Name <span class="required">*</span></label>
+              <input type="text" id="regName" name="name" placeholder="e.g. Ananya Rao" required />
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="regRoll">Roll Number <span class="required">*</span></label>
+              <input type="text" id="regRoll" name="roll" placeholder="e.g. CS2023045" required />
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="regEmail">Email Address <span class="required">*</span></label>
+              <input type="email" id="regEmail" name="email" placeholder="you@college.edu" required />
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="regPhone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="regPhone" name="phone" placeholder="10-digit mobile number" required />
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="regCollege">College Name <span class="required">*</span></label>
+              <input type="text" id="regCollege" name="college" placeholder="e.g. NIT Warangal" required />
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="regDepartment">Department <span class="required">*</span></label>
+              <input type="text" id="regDepartment" name="department" placeholder="e.g. Computer Science" required />
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="regYear">Year of Study <span class="required">*</span></label>
+              <select id="regYear" name="year" required>
+                <option value="">Select year</option>
+                <option value="1">1st Year</option>
+                <option value="2">2nd Year</option>
+                <option value="3">3rd Year</option>
+                <option value="4">4th Year</option>
+                <option value="pg">Postgraduate</option>
+              </select>
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="regEvent">Event Selection <span class="required">*</span></label>
+              <select id="regEvent" name="event" required>
+                <option value="">Select an event</option>
+                <option value="codestorm">CodeStorm — Coding</option>
+                <option value="hackthefuture">Hack the Future — Hackathon</option>
+                <option value="neuralnexus">Neural Nexus — AI Workshop</option>
+                <option value="botwars">Bot Wars — Robotics</option>
+                <option value="lanlegends">LAN Legends — Gaming</option>
+                <option value="researchrally">Research Rally — Paper Presentation</option>
+                <option value="innovateexpo">Innovate Expo — Project Expo</option>
+                <option value="bytebattle">Byte Battle — Quiz</option>
+              </select>
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="form-group full" id="regGenderGroup">
+              <label id="genderLabel">Gender <span class="required">*</span></label>
+              <div class="radio-group" role="radiogroup" aria-labelledby="genderLabel">
+                <label class="radio-option"><input type="radio" name="gender" value="female" /> Female</label>
+                <label class="radio-option"><input type="radio" name="gender" value="male" /> Male</label>
+                <label class="radio-option"><input type="radio" name="gender" value="other" /> Other</label>
+                <label class="radio-option"><input type="radio" name="gender" value="prefer-not" /> Prefer not to say</label>
+              </div>
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="form-group full" id="regPaymentGroup">
+              <label id="paymentLabel">Payment Mode <span class="required">*</span></label>
+              <div class="radio-group" role="radiogroup" aria-labelledby="paymentLabel">
+                <label class="radio-option"><input type="radio" name="payment" value="upi" /> UPI</label>
+                <label class="radio-option"><input type="radio" name="payment" value="card" /> Debit / Credit Card</label>
+                <label class="radio-option"><input type="radio" name="payment" value="netbanking" /> Net Banking</label>
+                <label class="radio-option"><input type="radio" name="payment" value="cash" /> Cash (at venue)</label>
+              </div>
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="form-group full">
+              <div class="terms-row">
+                <input type="checkbox" id="regTerms" name="terms" required />
+                <label for="regTerms">I agree to the <a href="#">terms &amp; conditions</a> and the fest code of conduct. <span class="required">*</span></label>
+              </div>
+              <span class="error-msg" role="alert"></span>
+            </div>
+
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top: 2.4rem;">Submit Registration</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Success Popup -->
+  <div class="success-popup" role="dialog" aria-label="Registration confirmation">
+    <div class="glass-card success-popup-card">
+      <div class="success-icon" aria-hidden="true">✓</div>
+      <h3 class="success-title">Registration Successful!</h3>
+      <p class="success-text">Thank you for registering.</p>
+      <button class="btn btn-primary success-close" style="margin-top: 2rem;">Done</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span class="logo-mark">&lt;/&gt;</span> TechNova 2026</a>
+          <p>A national level technical fest organized by the Department of Computer Science.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter / X">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="events.html">Events</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="speakers.html">Speakers</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+        <div class="footer-col">
+          <h5>Fest</h5>
+          <a href="about.html">About Us</a>
+          <a href="register.html">Registration</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <a href="tel:+911234567890">+91 12345 67890</a>
+          <a href="mailto:technova2026@university.edu">technova2026@university.edu</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 TechNova · Department of Computer Science. All rights reserved.</span>
+        <span>Designed &amp; built by the TechNova Web Team</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+  <script src="js/script.js"></script>
+  <script src="js/validation.js"></script>
+</body>
+</html>

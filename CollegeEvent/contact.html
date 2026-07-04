@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | TechNova 2026</title>
+  <meta name="description" content="Get in touch with the TechNova 2026 organizing team." />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-mark"></div>
+    <p class="loader-text">LOADING CONTACT ...</p>
+  </div>
+
+  <header>
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="container">
+        <a href="index.html" class="nav-logo"><span class="logo-mark" aria-hidden="true">&lt;/&gt;</span> TechNova <span class="logo-year">2026</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="register.html" class="btn btn-primary btn-sm">Register Now</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle dark or light theme">🌙</button>
+          <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">./contact</span>
+        <h1>Let's Talk</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid contact-grid">
+
+          <div class="reveal">
+            <div class="section-heading">
+              <h2>Reach the Organizing Team</h2>
+              <p>Questions about registration, sponsorship or media? We usually reply within 48 hours.</p>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">📍</div>
+              <div>
+                <h4>Address</h4>
+                <p>Department of Computer Science, University Campus, Sector 12, Hyderabad, Telangana – 500032</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="tel:+911234567890">+91 12345 67890</a></p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">✉️</div>
+              <div>
+                <h4>Email</h4>
+                <p><a href="mailto:technova2026@university.edu">technova2026@university.edu</a></p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">🌐</div>
+              <div>
+                <h4>Social Media</h4>
+                <div class="footer-socials">
+                  <a href="#" aria-label="Instagram">📷</a>
+                  <a href="#" aria-label="LinkedIn">in</a>
+                  <a href="#" aria-label="Twitter / X">𝕏</a>
+                  <a href="#" aria-label="YouTube">▶</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="map-embed" style="margin-top: var(--space-md);">
+              <iframe
+                title="University campus location map"
+                src="https://www.google.com/maps?q=Hyderabad,Telangana&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                aria-label="Map showing the university campus location">
+              </iframe>
+            </div>
+          </div>
+
+          <form id="contactForm" class="glass-card form-card reveal reveal-delay-1" novalidate style="margin: 0;">
+            <div class="section-heading">
+              <h3>Send a Message</h3>
+            </div>
+
+            <div class="grid" style="gap: var(--space-md);">
+              <div class="form-group">
+                <label for="contactName">Full Name <span class="required">*</span></label>
+                <input type="text" id="contactName" name="name" placeholder="Your name" required />
+                <span class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span class="required">*</span></label>
+                <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required />
+                <span class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject">Subject <span class="required">*</span></label>
+                <input type="text" id="contactSubject" name="subject" placeholder="What's this about?" required />
+                <span class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Message <span class="required">*</span></label>
+                <textarea id="contactMessage" name="message" placeholder="Write your message..." required></textarea>
+                <span class="error-msg" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Success Popup (shared markup, used by validation.js) -->
+  <div class="success-popup" role="dialog" aria-label="Message confirmation">
+    <div class="glass-card success-popup-card">
+      <div class="success-icon" aria-hidden="true">✓</div>
+      <h3 class="success-title">Message Sent!</h3>
+      <p class="success-text">Thanks for reaching out.</p>
+      <button class="btn btn-primary success-close" style="margin-top: 2rem;">Done</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span class="logo-mark">&lt;/&gt;</span> TechNova 2026</a>
+          <p>A national level technical fest organized by the Department of Computer Science.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter / X">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="events.html">Events</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="speakers.html">Speakers</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+        <div class="footer-col">
+          <h5>Fest</h5>
+          <a href="about.html">About Us</a>
+          <a href="register.html">Registration</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <a href="tel:+911234567890">+91 12345 67890</a>
+          <a href="mailto:technova2026@university.edu">technova2026@university.edu</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 TechNova · Department of Computer Science. All rights reserved.</span>
+        <span>Designed &amp; built by the TechNova Web Team</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+  <script src="js/script.js"></script>
+  <script src="js/validation.js"></script>
+</body>
+</html>
